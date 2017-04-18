@@ -7,3 +7,4 @@ Resources
 * [Akka Streams](http://doc.akka.io/docs/akka/2.5.0/scala/stream/index.html)
 * [Project Reactor](https://projectreactor.io/)
 * [RxJava](http://reactivex.io/)
+* [Vert.x](http://vertx.io/)
