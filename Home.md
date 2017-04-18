@@ -13,5 +13,5 @@ Below are couple of topics which may act as a starting point for the project :
 * Java Puzzlers
 * Gradle
 * Rust - or how to make system lvl programming fun again!
-* Logs as a Service architecture (sunday thoughts) - Lambda in mind
+* Logs as a Service architecture (sunday thoughts)
 * To be continued ...
