@@ -12,6 +12,7 @@ Below are couple of topics which may act as a starting point for the project :
 * Java Memory Model
 * Java Puzzlers
 * Gradle
+* Rust or how to make system lvl programming fun again!
 * To be continued ...
 
 
