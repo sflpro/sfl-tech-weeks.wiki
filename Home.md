@@ -1,1 +1,17 @@
-Welcome to the sfl-tech-weeks wiki!
+Welcome to the 'SFL Tech Week' wiki. 
+
+'SFL Tech Weeks' is a collaborative effort of the SFL staff towards digging into various topics via open discussions/brainstorming.
+Below are couple of topics which may act as a starting point for the project :
+* Patterns (OOP, Architectural, Refactoring)
+* DDD (Domain Driven Design)
+* Reactive Systems
+* Scala
+* Algorithms
+* Java Performance Analysis
+* Garbage Collection Insights (Shenandoah)
+* Java Memory Model
+* Java Puzzlers
+* Gradle
+* To be continued ...
+
+
