@@ -15,4 +15,5 @@ Below are couple of topics which may act as a starting point for the project :
 * Rust - or how to make System LVL Programming fun again!
 * Logs as a Service architecture (sunday thoughts)
 * Dependency injection in Scala
+* Functional programming
 * To be continued ...
