@@ -6,6 +6,7 @@ Below are couple of topics which may act as a starting point for the project :
 * [DDD (Domain Driven Design)](https://github.com/sflpro/sfl-tech-weeks/wiki/Domain-Driven-Design)
 * [Reactive Systems](https://github.com/sflpro/sfl-tech-weeks/wiki/Reactive-systems)
 * Scala
+* Scala DI
 * Algorithms
 * Java Performance Analysis
 * Garbage Collection Insights (Shenandoah)
