@@ -13,9 +13,9 @@ Below are couple of topics which may act as a starting point for the project :
 * Java Memory Model
 * Java Puzzlers
 * Gradle
-* Kotlin
 * Rust - or how to make system lvl programming fun again!
 * Logs as a Service architecture (sunday thoughts)
 * Dependency injection in Scala
 * Functional programming
+* Kotlin
 * To be continued ...
